@@ -20,7 +20,7 @@ This platform will guide you through your journey to becoming proficient in comp
 ---
 
 ## 🗓️ Weeks
-- [Week 00 (Getting start)](./Week 00 (Getting Started))
+- [Week 00 (Getting start)](./Week-00-(Getting-Started))
 - [Week 01 (Introduction to cpp)](#)
 - [Week 02 (Conditions)](#)
 - [Week 03 (Loops)](#)
